@@ -1,5 +1,26 @@
 # Changelog
 
+## 2026.12.08
+
+### What Changed
+- **Own "Kiro I3" login entry.** It creates the config folder at login when it is missing (a desktop installed after the user was made never got it from skel), and the plain upstream entry is hidden by a pacman hook.
+- Volume tray icon: volctl (with snixembed).
+- Polybar config: super+F9 opens virt-manager, ctrl+alt+c opens chromium.
+- i3-wm, i3status and feh are now dependencies, so the login works however the package was installed.
+
+### Technical Details
+- Promoted from the testing twin kiro-i3-nemesis (476fae5): its tested files copied in, not merged, so the twin's docs and package name stay there.
+- Recipe (KIRO-PKG-BUILD-APPS): the runtime `depends` and the hide step in `readme.install`.
+- Tested on the twin on picard and riker (logins as new and existing users, break test, ATT install test 2026-12-08).
+
+### Files Modified
+- `etc/skel/.config/i3/config`
+- `etc/skel/.config/i3/config-polybar`
+- `usr/bin/kiro-i3-hide-upstream-session`
+- `usr/bin/kiro-i3-session`
+- `usr/share/libalpm/hooks/kiro-i3-hide-upstream-session.hook`
+- `usr/share/xsessions/kiro-i3.desktop`
+
 ## 2026.10.22
 
 ### Power menu key calls kiro-powermenu

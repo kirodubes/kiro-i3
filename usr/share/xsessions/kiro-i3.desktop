@@ -1,0 +1,6 @@
+[Desktop Entry]
+Name=Kiro I3
+Comment=Kiro i3 edition (i3 with Kiro's config, created at login when missing)
+Exec=kiro-i3-session
+Type=Application
+DesktopNames=i3

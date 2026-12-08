@@ -396,7 +396,8 @@ exec_always --no-startup-id numlockx on
 
 # volume
 # exec --no-startup-id pasystray
-exec --no-startup-id volumeicon
+# volctl 1.x is SNI-only; snixembed shows its icon in the XEmbed tray (started first)
+exec --no-startup-id sh -c 'command -v snixembed >/dev/null && { pgrep -x snixembed >/dev/null || snixembed --fork; }; exec volctl'
 
 # variety
 # exec --no-startup-id variety
@@ -444,8 +445,8 @@ bindsym control+Shift+Escape exec --no-startup-id xfce4-taskmanager;focus
 # settings
 bindsym control+mod1+m exec --no-startup-id xfce4-settings-manager
 
-# catfish
-bindsym control+mod1+c exec --no-startup-id catfish;focus
+# chromium
+bindsym control+mod1+c exec --no-startup-id chromium -no-default-browser-check;focus
 
 # archlinux-logout
 bindsym control+mod1+k exec --no-startup-id archlinux-logout
@@ -509,8 +510,8 @@ bindsym $mod+Shift+Return exec --no-startup-id thunar;focus
 bindsym $mod+Shift+KP_Enter exec --no-startup-id thunar;focus
 bindsym control+mod1+b exec --no-startup-id thunar;focus
 
-# Audio application
-bindsym $mod+F9 exec --no-startup-id lollypop;focus
+# virt-manager
+bindsym $mod+F9 exec --no-startup-id virt-manager;focus
 # bindsym $mod+F9 exec --no-startup-id geary;focus
 # bindsym control+mod1+e exec --no-startup-id geary;focus
 

@@ -389,7 +389,8 @@ exec_always --no-startup-id numlockx on
 
 # volume
 # exec --no-startup-id pasystray
-exec --no-startup-id volumeicon
+# volctl 1.x is SNI-only; snixembed shows its icon in the XEmbed tray (started first)
+exec --no-startup-id sh -c 'command -v snixembed >/dev/null && { pgrep -x snixembed >/dev/null || snixembed --fork; }; exec volctl'
 
 # variety
 exec --no-startup-id variety

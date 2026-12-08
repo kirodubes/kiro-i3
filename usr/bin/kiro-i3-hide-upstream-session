@@ -1,0 +1,21 @@
+#!/bin/sh
+#####################################################################
+# Author    : Erik Dubois
+# Website   : https://kiroproject.be
+#####################################################################
+#   DO NOT JUST RUN THIS. EXAMINE AND JUDGE. RUN AT YOUR OWN RISK.
+#
+# Purpose:
+#   Hide the upstream "i3" session so only "Kiro i3" is offered in the
+#   display manager: stamps NoDisplay=true onto /usr/share/xsessions/i3.desktop
+#   when not already present.
+# Why:
+#   Both entries start the same i3 on ~/.config/i3, but only Kiro's creates
+#   that config when it is missing. A pacman hook re-runs this after every
+#   i3 upgrade, which restores the file.
+#####################################################################
+
+desktop=/usr/share/xsessions/i3.desktop
+[ -f "$desktop" ] || exit 0
+grep -q '^NoDisplay=true$' "$desktop" && exit 0
+printf 'NoDisplay=true\n' >> "$desktop"

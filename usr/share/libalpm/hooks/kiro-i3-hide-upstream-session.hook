@@ -1,0 +1,12 @@
+# Re-hide the upstream i3 session after an install/upgrade restores /usr/share/xsessions/i3.desktop.
+# Keeps "Kiro i3" the only selectable i3 entry. See /usr/bin/kiro-i3-hide-upstream-session.
+[Trigger]
+Operation = Install
+Operation = Upgrade
+Type = Path
+Target = usr/share/xsessions/i3.desktop
+
+[Action]
+Description = Hiding upstream i3 session (Kiro i3 is the supported entry)...
+When = PostTransaction
+Exec = /usr/bin/kiro-i3-hide-upstream-session
