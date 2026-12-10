@@ -537,7 +537,6 @@ bindsym $mod+Control+Print exec --no-startup-id flameshot gui
 # floating enabled from some programs - find with xprop
 
 # for_window [class="Archlinux-tweak-tool.py"] floating enable
-for_window [class="Arcolinux-calamares-tool.py"] floating enable
 for_window [class="Bleachbit"] floating disable
 for_window [class="Blueberry.py"] floating enable
 for_window [class="Brasero"] floating disable

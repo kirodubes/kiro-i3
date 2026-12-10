@@ -7,6 +7,7 @@
   Calamares, so the live session had nothing to install with. The session now starts it, the same way ohmychadwm
   and kiro-chadwm do.
   The same change is in the twin kiro-i3-nemesis, so a later promotion keeps it.
+- Removed the floating window rule for `Arcolinux-calamares-tool.py`, an ArcoLinux tool Kiro never ships.
 
 ### Technical Details
 - Right after the polkit agent: `[ -d /run/archiso/bootmnt ] && ! pgrep -x calamares >/dev/null && calamares_polkit -d -style kvantum`.
