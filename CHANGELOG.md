@@ -1,5 +1,24 @@
 # Changelog
 
+## 2026.12.10
+
+### What Changed
+- **The installer starts by itself on the live ISO.** A i3-only ISO built with KIB has no XFCE to launch
+  Calamares, so the live session had nothing to install with. The session now starts it, the same way ohmychadwm
+  and kiro-chadwm do.
+  The same change is in the twin kiro-i3-nemesis, so a later promotion keeps it.
+
+### Technical Details
+- Right after the polkit agent: `[ -d /run/archiso/bootmnt ] && ! pgrep -x calamares >/dev/null && calamares_polkit -d -style kvantum`.
+  The bootmnt folder exists only in the live session, so on an installed system the line does nothing; nothing has
+  to remove it after the install. After the polkit agent, because `calamares_polkit` asks for the password through
+  pkexec. The `pgrep` guard keeps a reload of the autostart from opening a second installer.
+- Existing users keep their own config (skel is copied once): only new users and fresh installs get the line.
+
+### Files Modified
+- `etc/skel/.config/i3/config`
+- `etc/skel/.config/i3/config-polybar`
+
 ## 2026.12.08
 
 ### What Changed

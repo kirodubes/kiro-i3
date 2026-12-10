@@ -369,6 +369,11 @@ for_window [class="Spotify"] focus
 # Authentication dialog
 exec --no-startup-id /usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1 &
 
+# Live ISO only: start the installer (the bootmnt folder exists only in the live session, so this does nothing once
+# installed). After the polkit agent, because calamares_polkit asks for the password through pkexec. The pgrep
+# guard keeps a reload of this script from opening a second installer.
+exec --no-startup-id sh -c '[ -d /run/archiso/bootmnt ] && ! pgrep -x calamares >/dev/null && calamares_polkit -d -style kvantum'
+
 # Updater
 exec --no-startup-id pamac-tray
 
