@@ -435,6 +435,9 @@ exec --no-startup-id /usr/lib/xfce4/notifyd/xfce4-notifyd &
 # ArchLinux Tweak Tool
 bindsym control+mod1+e exec --no-startup-id archlinux-tweak-tool
 
+# kiro-twm-tweak-tool (resolution, wallpaper, theme, gaps)
+bindsym control+mod1+h exec --no-startup-id kiro-twm-tweak-tool
+
 
 # terminal
 bindsym $mod+Return exec --no-startup-id alacritty;focus

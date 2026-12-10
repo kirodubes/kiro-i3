@@ -518,6 +518,9 @@ bindsym $mod+F9 exec --no-startup-id virt-manager;focus
 bindsym $mod+F10 exec --no-startup-id spotify;focus
 bindsym control+mod1+s exec --no-startup-id fish-tweak-tool;focus
 
+# kiro-twm-tweak-tool (resolution, wallpaper, theme, gaps)
+bindsym control+mod1+h exec --no-startup-id kiro-twm-tweak-tool
+
 ################# screenshots                      
 
 bindsym Print exec --no-startup-id scrot 'Kiro-%Y-%m-%d-%s_screenshot_$wx$h.jpg' -e 'mv $f $$(xdg-user-dir PICTURES)'

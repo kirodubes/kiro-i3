@@ -3,6 +3,9 @@
 ## 2026.12.10
 
 ### What Changed
+- **Ctrl+Alt+H opens the Kiro TWM Tweak Tool** (resolution, wallpaper, and i3's colour theme, gaps and border
+  width), in `config` and in the polybar variant `config-polybar`; `keybindings.txt` lists it. The same change is in
+  the twin kiro-i3-nemesis.
 - **The installer starts by itself on the live ISO.** A i3-only ISO built with KIB has no XFCE to launch
   Calamares, so the live session had nothing to install with. The session now starts it, the same way ohmychadwm
   and kiro-chadwm do.
@@ -10,6 +13,9 @@
 - Removed the floating window rule for `Arcolinux-calamares-tool.py`, an ArcoLinux tool Kiro never ships.
 
 ### Technical Details
+- `control+mod1+h` was free. The tool switches themes the way ATT's Themer does (the `##START/STOP THEMING`
+  blocks from the `*.theme` files), so both tools keep agreeing. Users who already have `~/.config/i3` keep their
+  own config and add the bind themselves or start the tool from the menu.
 - Right after the polkit agent: `[ -d /run/archiso/bootmnt ] && ! pgrep -x calamares >/dev/null && calamares_polkit -d -style kvantum`.
   The bootmnt folder exists only in the live session, so on an installed system the line does nothing; nothing has
   to remove it after the install. After the polkit agent, because `calamares_polkit` asks for the password through
@@ -19,6 +25,7 @@
 ### Files Modified
 - `etc/skel/.config/i3/config`
 - `etc/skel/.config/i3/config-polybar`
+- `etc/skel/.config/i3/keybindings.txt`
 
 ## 2026.12.08
 
