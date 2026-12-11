@@ -625,10 +625,10 @@ bindsym XF86AudioStop exec --no-startup-id playerctl stop
 # bindsym XF86AudioPrev exec --no-startup-id "dbus-send --print-reply --dest=org.mpris.MediaPlayer2.spotify /org/mpris/MediaPlayer2 org.mpris.MediaPlayer2.Player.Previous"
 # bindsym XF86AudioStop exec --no-startup-id "dbus-send --print-reply --dest=org.mpris.MediaPlayer2.spotify /org/mpris/MediaPlayer2 org.mpris.MediaPlayer2.Player.Stop"
 
-################# xbacklight                       
+################# brightnessctl                    
 
-bindsym XF86MonBrightnessUp exec --no-startup-id xbacklight -inc 10
-bindsym XF86MonBrightnessDown exec --no-startup-id xbacklight -dec 10
+bindsym XF86MonBrightnessUp exec --no-startup-id brightnessctl -c backlight set +10%
+bindsym XF86MonBrightnessDown exec --no-startup-id brightnessctl -c backlight set 10%-
 
 ################# bar toggle                       
 

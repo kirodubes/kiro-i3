@@ -124,8 +124,8 @@
   XF86AudioNext             playerctl next
   XF86AudioPrev             playerctl previous
   XF86AudioStop             playerctl stop
-  XF86MonBrightnessUp       brightness +10 (xbacklight)
-  XF86MonBrightnessDown     brightness -10 (xbacklight)
+  XF86MonBrightnessUp       brightness +10 (brightnessctl)
+  XF86MonBrightnessDown     brightness -10 (brightnessctl)
   alt + t                   variety: trash wallpaper
   alt + n                   variety: next wallpaper
   alt + Right               variety: next wallpaper

@@ -1,5 +1,16 @@
 # Changelog
 
+## 2026.12.11
+
+### What Changed
+- Brightness keys use `brightnessctl -c backlight` instead of `xbacklight`, which no Kiro package installs; media keys need `playerctl`. The package recipe now depends on both.
+
+### Technical Details
+- `config` and `config-polybar`: XF86MonBrightnessUp/Down → `brightnessctl -c backlight set +10%` / `10%-` (+20% / 20%- in config-polybar, as before); keybindings.txt names brightnessctl. Recipe: `playerctl`, `brightnessctl` added to depends. Same fix as kiro-awesome (23f0793).
+
+### Files Modified
+- `etc/skel/.config/i3/config`, `etc/skel/.config/i3/config-polybar`, `etc/skel/.config/i3/keybindings.txt`
+
 ## 2026.12.10
 
 ### What Changed
