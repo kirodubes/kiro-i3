@@ -5,8 +5,8 @@
 ### What Changed
 - **Own polybar for i3** in `~/.config/i3/polybar/` (Erik: "do the i3 polybar folder", "strip polybar from anything
   not useful on i3"), the way herbstluftwm keeps its bar in its own folder. Off by default: i3bar stays the bar until
-  Kiro TWM Tweak Tool (Ctrl+Alt+H > Theme > Use polybar instead of i3bar) turns it on; the tool also copies this
-  folder for users whose i3 config is older than it.
+  Kiro TWM Tweak Tool Premium (Ctrl+Alt+H > Theme > Use polybar instead of i3bar) turns it on (the free tool shows
+  that switch greyed out, Erik: polybar is premium); it also copies this folder for users whose i3 config is older.
 - Removed `config-polybar`, an old ArcoLinux i3 config that only ATT's former Themer swapped in.
 
 ### Technical Details
