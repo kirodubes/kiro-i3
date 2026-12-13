@@ -1,5 +1,34 @@
 # Changelog
 
+## 2026.12.13
+
+### What Changed
+- **Own polybar for i3** in `~/.config/i3/polybar/` (Erik: "do the i3 polybar folder", "strip polybar from anything
+  not useful on i3"), the way herbstluftwm keeps its bar in its own folder. Off by default: i3bar stays the bar until
+  Kiro TWM Tweak Tool (Ctrl+Alt+H > Theme > Use polybar instead of i3bar) turns it on; the tool also copies this
+  folder for users whose i3 config is older than it.
+- Removed `config-polybar`, an old ArcoLinux i3 config that only ATT's former Themer swapped in.
+
+### Technical Details
+- `polybar/config.ini` (182 lines) is kiro-polybar's `mainbar-i3` renamed `main` with only the modules it shows
+  (menu, i3, xwindow, kernel, memory2, cpu2, date, tray) and `[global/wm]`, `[settings]`, `[colors]`; the 26 other
+  bars, the unused modules and the comments are gone. The menu opens rofi with `scripts/rofi/launcher2.rasi` (+ its
+  `colors.rasi`), now under the i3 folder.
+- `polybar/launch.sh`: one bar per monitor (`polybar --list-monitors`, `MONITOR=`), quits running bars of this user
+  first, logs to `$XDG_RUNTIME_DIR/polybar-i3.log`; same shape as kiro-hlwm's (bash template exclusion added in
+  Kiro-HQ TEMPLATE_EXCLUSIONS.md: run by the WM, failing `killall` is normal).
+- `config`: the commented polybar line points at `~/.config/i3/polybar/launch.sh`.
+- Recipe: optdepends `polybar`, `ttf-font-awesome` (bar icons).
+- Tested on the kirotux-i3 VM with an i3 config from before this change: the TWM tool copied the folder, repointed
+  the line, the bar showed every module, the menu opened rofi, switching back gave i3bar.
+
+### Files Modified
+- etc/skel/.config/i3/polybar/ (new: config.ini, launch.sh, scripts/rofi/launcher2.rasi, scripts/rofi/colors.rasi)
+- etc/skel/.config/i3/config
+- etc/skel/.config/i3/config-polybar (removed)
+- CHANGELOG.md
+- ~/KIRO-PKG-BUILD-APPS/<recipe>/PKGBUILD (optdepends)
+
 ## 2026.12.11
 
 ### What Changed
