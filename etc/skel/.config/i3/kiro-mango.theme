@@ -1,5 +1,5 @@
     ##START THEMING BAR
-    #Theme name : ArcoLinux Mango
+    #Theme name : Kiro Mango
 
     # i3 bar colors
     # variable border background Text
@@ -20,7 +20,7 @@
     ##STOP THEMING BAR
 
     ##START THEMING WM
-    #Theme name : ArcoLinux Mango
+    #Theme name : Kiro Mango
 
     # Window color settings
     # class                 border  backgr. text    indicator

@@ -1,5 +1,5 @@
     ##START THEMING BAR
-    #Theme name : ArcoLinux Var Ashes
+    #Theme name : Kiro Var Ashes
 
     # i3 bar colors
     # variable border background Text
@@ -37,7 +37,7 @@
     ##STOP THEMING BAR
 
     ##START THEMING WM
-    #Theme name : ArcoLinux Var Ashes
+    #Theme name : Kiro Var Ashes
 
     set $base00 #1C2023
     set $base01 #393F45

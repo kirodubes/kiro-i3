@@ -1,5 +1,5 @@
     ##START THEMING BAR
-    #Theme name : ArcoLinux Sunset
+    #Theme name : Kiro Mastermind
 
     # i3 bar colors
     # variable border background Text
@@ -11,7 +11,7 @@
 
         # colorclass           border  backgr. text
         focused_workspace     #a9a9a9 #5f676a #eeeeee
-        active_workspace      #a9a9a9 #5f676a #eeeeee
+        active_workspace      #a9a9a9 #5f676a #a9a9a9
         inactive_workspace    #a9a9a9 #222222 #a9a9a9
         urgent_workspace      #a9a9a9 #e82951 #FFFFFF
         }
@@ -20,15 +20,15 @@
     ##STOP THEMING BAR
 
     ##START THEMING WM
-    #Theme name : ArcoLinux Sunset
+    #Theme name : Kiro Mastermind
 
     # Window color settings
     # class                 border  backgr. text    indicator
-    client.focused          #FFAF00 #FFAF00 #333333 #FFAF00
-    client.unfocused        #222222 #222222 #aaaaaa #222222
-    client.focused_inactive #222222 #222222 #aaaaaa #222222
-    client.placeholder      #222222 #222222 #aaaaaa #222222
-    client.urgent           #d42121 #d42121 #ffffff #d42121
+    client.focused          #4c7899 #4c7899 #ffffff #4c7899
+    client.unfocused        #333333 #222222 #888888 #292d2e
+    client.focused_inactive #333333 #222222 #888888 #292d2e
+    client.placeholder      #333333 #222222 #888888 #292d2e
+    client.urgent           #900000 #900000 #ffffff #900000
 
     client.background       #242424
 

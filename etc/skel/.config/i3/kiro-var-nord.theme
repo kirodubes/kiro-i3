@@ -1,5 +1,5 @@
     ##START THEMING BAR
-    #Theme name : ArcoLinux Var Nord
+    #Theme name : Kiro Var Nord
 
     # i3 bar colors
     # variable border background Text
@@ -40,7 +40,7 @@
     ##STOP THEMING BAR
 
     ##START THEMING WM
-    #Theme name : ArcoLinux Var Nord
+    #Theme name : Kiro Var Nord
 
     set $nord0   #2E3440
     set $nord1   #3B4252

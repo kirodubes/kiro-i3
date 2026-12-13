@@ -8,6 +8,10 @@
   Kiro TWM Tweak Tool Premium (Ctrl+Alt+H > Theme > Use polybar instead of i3bar) turns it on (the free tool shows
   that switch greyed out, Erik: polybar is premium); it also copies this folder for users whose i3 config is older.
 - Removed `config-polybar`, an old ArcoLinux i3 config that only ATT's former Themer swapped in.
+- **i3 colour themes renamed from arcolinux-… to kiro-…** (Erik: "lets change them to kiro-.."): the 21
+  `kiro-<name>.theme` files and their `Theme name : Kiro <Name>` lines ("ArcoLinux Pinky from ArcoLinux
+  Coritani" became "Kiro Pinky"). Existing users keep their arcolinux-* files; Kiro TWM Tweak Tool still
+  recognises those and shows their pictures.
 
 ### Technical Details
 - `polybar/config.ini` (182 lines) is kiro-polybar's `mainbar-i3` renamed `main` with only the modules it shows
@@ -21,10 +25,14 @@
 - Recipe: optdepends `polybar`, `ttf-font-awesome` (bar icons).
 - Tested on the kirotux-i3 VM with an i3 config from before this change: the TWM tool copied the folder, repointed
   the line, the bar showed every module, the menu opened rofi, switching back gave i3bar.
+- Theme rename: `git mv` of the 21 files, `Theme name : ArcoLinux ` → `Theme name : Kiro ` in them and in the
+  two blocks of `config`. Nothing else in kiro-i3 names the files. Tested on the kirotux-i3 VM: a new user's
+  setup (nested test from /etc/skel) on kiro-mind/kiro-default, an older setup still on arcolinux-noclue.
 
 ### Files Modified
 - etc/skel/.config/i3/polybar/ (new: config.ini, launch.sh, scripts/rofi/launcher2.rasi, scripts/rofi/colors.rasi)
 - etc/skel/.config/i3/config
+- etc/skel/.config/i3/arcolinux-*.theme → kiro-*.theme (21)
 - etc/skel/.config/i3/config-polybar (removed)
 - CHANGELOG.md
 - ~/KIRO-PKG-BUILD-APPS/<recipe>/PKGBUILD (optdepends)

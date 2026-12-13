@@ -1,11 +1,11 @@
     ##START THEMING BAR
-    #Theme name : ArcoLinux Gravemind
+    #Theme name : Kiro Firedust
 
     # i3 bar colors
     # variable border background Text
 
     colors {
-        background #4b4b4b
+        background #2F2F2F
         statusline #eeeeee
         separator  #666666
 
@@ -20,15 +20,15 @@
     ##STOP THEMING BAR
 
     ##START THEMING WM
-    #Theme name : ArcoLinux Gravemind
+    #Theme name : Kiro Firedust
 
     # Window color settings
     # class                 border  backgr. text    indicator
-    client.focused          #3c5bcb #3c5bcb #dddddd #3c5bcb
-    client.unfocused        #000000 #000000 #555555 #292d2e
-    client.focused_inactive #000000 #000000 #555555 #292d2e
-    client.placeholder      #000000 #000000 #555555 #292d2e
-    client.urgent           #2f343a #900000 #ffffff #900000
+    client.focused          #d64937 #d64937 #2D2D2D #d64937
+    client.unfocused        #2D2D2D #2d2d2d #dcdcdc #292d2e
+    client.focused_inactive #2d2d2d #2d2d2d #dcdcdc #484e50
+    client.placeholder      #2d2d2d #2d2d2d #dcdcdc #484e502
+    client.urgent           #2D2D2D #2D2D2D #dcdcdc #900000
 
     client.background       #242424
 

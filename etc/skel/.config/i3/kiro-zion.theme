@@ -1,5 +1,5 @@
     ##START THEMING BAR
-    #Theme name : ArcoLinux Zion
+    #Theme name : Kiro Zion
 
     # i3 bar colors
     # variable border background Text
@@ -40,7 +40,7 @@
     ##STOP THEMING BAR
 
     ##START THEMING WM
-    #Theme name : ArcoLinux Zion
+    #Theme name : Kiro Zion
 
     # Window color settings
     # class  border background text indicator

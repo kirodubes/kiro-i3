@@ -1,5 +1,5 @@
     ##START THEMING BAR
-    #Theme name : ArcoLinux Var Sulpher
+    #Theme name : Kiro Var Sulpher
 
     # i3 bar colors
     # variable border background Text
@@ -37,7 +37,7 @@
     ##STOP THEMING BAR
 
     ##START THEMING WM
-    #Theme name : ArcoLinux Var Sulpher
+    #Theme name : Kiro Var Sulpher
 
     set $base00 #202746
     set $base01 #293256

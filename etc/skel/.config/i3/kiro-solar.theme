@@ -1,5 +1,5 @@
     ##START THEMING BAR
-    #Theme name : ArcoLinux Solar
+    #Theme name : Kiro Solar
 
     # i3 bar colors
     # variable border background Text
@@ -20,7 +20,7 @@
     ##STOP THEMING BAR
 
     ##START THEMING WM
-    #Theme name : ArcoLinux Solar
+    #Theme name : Kiro Solar
 
     # Window color settings
     # class                 border  backgr. text    indicator

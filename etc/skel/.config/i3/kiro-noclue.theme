@@ -1,18 +1,18 @@
     ##START THEMING BAR
-    #Theme name : ArcoLinux Frama
+    #Theme name : Kiro Noclue
 
     # i3 bar colors
     # variable border background Text
 
     colors {
         background #2F2F2F
-        statusline #eeeeee
+        statusline #DAD58B
         separator  #666666
 
         # colorclass           border  backgr. text
-        focused_workspace     #333333 #AFD700 #ffffff
-        active_workspace      #333333 #222222 #888888
-        inactive_workspace    #333333 #222222 #888888
+        focused_workspace     #333333 #DAD58B #000000
+        active_workspace      #333333 #222222 #aaaaaa
+        inactive_workspace    #333333 #222222 #aaaaaa
         urgent_workspace      #a9a9a9 #d42121 #FFFFFF
         }
 
@@ -20,14 +20,14 @@
     ##STOP THEMING BAR
 
     ##START THEMING WM
-    #Theme name : ArcoLinux Frama
+    #Theme name : Kiro Noclue
 
     # Window color settings
     # class                 border  backgr. text    indicator
-    client.focused          #AFD700 #AFD700 #000000 #AFD700
-    client.unfocused        #111111 #768e10 #000000 #000000
-    client.focused_inactive #111111 #768e10 #000000 #000000
-    client.placeholder      #111111 #768e10 #000000 #000000
+    client.focused          #DAD58B #DAD58B #000000 #DAD58B
+    client.unfocused        #DAAE8B #DAAE8B #000000 #DAAE8B
+    client.focused_inactive #DAAE8B #DAAE8B #000000 #DAAE8B
+    client.placeholder      #DAAE8B #DAAE8B #000000 #DAAE8B
     client.urgent           #d42121 #d42121 #f7f7f7 #d42121
 
     client.background       #242424

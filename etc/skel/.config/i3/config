@@ -764,7 +764,7 @@ bar {
     # in order for the system trayicons to show up in polybar
 
     ##START THEMING BAR
-    # Theme name : ArcoLinux Default
+    # Theme name : Kiro Default
 
     # i3 bar colors
     # variable border background Text
@@ -785,7 +785,7 @@ bar {
     ##STOP THEMING BAR
 
     ##START THEMING WM
-    # Theme name : ArcoLinux Default
+    # Theme name : Kiro Default
 
     # Window color settings
     # class                 border  backgr. text    indicator
