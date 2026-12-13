@@ -12,6 +12,9 @@
   `kiro-<name>.theme` files and their `Theme name : Kiro <Name>` lines ("ArcoLinux Pinky from ArcoLinux
   Coritani" became "Kiro Pinky"). Existing users keep their arcolinux-* files; Kiro TWM Tweak Tool still
   recognises those and shows their pictures.
+- **Screen drawn fully after a resolution change at login.** With a saved layout bigger than the default
+  (1920x1080 on a 1280x800 VM), only the old 1280x800 corner was drawn after login: the rest black, i3bar
+  included. The compositor now starts after the saved layout.
 
 ### Technical Details
 - `polybar/config.ini` (182 lines) is kiro-polybar's `mainbar-i3` renamed `main` with only the modules it shows
@@ -28,6 +31,10 @@
 - Theme rename: `git mv` of the 21 files, `Theme name : ArcoLinux ` → `Theme name : Kiro ` in them and in the
   two blocks of `config`. Nothing else in kiro-i3 names the files. Tested on the kirotux-i3 VM: a new user's
   setup (nested test from /etc/skel) on kiro-mind/kiro-default, an older setup still on arcolinux-noclue.
+- `config`: `exec_always … sh -c 'f=…/.screenlayout/$(whoami).sh; [ -f "$f" ] && sh "$f"; exec fastcompmgr -c'`
+  instead of a bare `fastcompmgr -c` that ran next to the layout `exec` and raced it (the other Kiro X11 TWMs
+  already start it after the layout in their autostart scripts; checked). Tested on the kirotux-i3 VM: reboot
+  with a 1920x1080 layout comes up fully drawn.
 
 ### Files Modified
 - etc/skel/.config/i3/polybar/ (new: config.ini, launch.sh, scripts/rofi/launcher2.rasi, scripts/rofi/colors.rasi)

@@ -714,7 +714,9 @@ mode "$mode_gaps_outer" {
 
 ################# compositor (fastcompmgr)
 
-exec_always --no-startup-id fastcompmgr -c
+# After the saved screen layout: started next to it, fastcompmgr raced the resize and kept painting only the
+# old screen size (the rest black, i3bar included). Running the layout again on an i3 restart does no harm.
+exec_always --no-startup-id sh -c 'f="$HOME/.screenlayout/$(whoami).sh"; [ -f "$f" ] && sh "$f"; exec fastcompmgr -c'
 
 bindsym $mod+g exec --no-startup-id ~/.config/i3/scripts/fastcompmgr-toggle.sh
 
