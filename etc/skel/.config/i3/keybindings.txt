@@ -17,7 +17,7 @@
   ctrl + alt + KP_Enter     alacritty (terminal)
   F12                       alacritty (terminal)
   super + F1                vivaldi-stable (browser)
-  super + w                 web browser (exo-open)
+  super + w                 web browser (your default browser)
   ctrl + alt + f            firefox (browser)
   ctrl + alt + v            vivaldi-stable (browser)
   ctrl + alt + c            chromium (browser)

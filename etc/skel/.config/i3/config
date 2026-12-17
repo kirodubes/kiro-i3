@@ -477,7 +477,8 @@ bindsym --release $mod+Escape exec xkill
 # Browser
 bindsym $mod+F1 exec --no-startup-id vivaldi-stable;focus
 # qwerty/azerty conflict with w
-bindsym $mod+w exec --no-startup-id exo-open --launch webbrowser;focus
+# Default browser without exo-open: exo's helpers come with xfce4-settings, not on the KiroTux X11 ISOs (2026-12-17)
+bindsym $mod+w exec --no-startup-id gtk-launch "$(xdg-settings get default-web-browser)" || firefox;focus
 bindsym control+mod1+f exec --no-startup-id firefox;focus
 bindsym control+mod1+v exec --no-startup-id vivaldi-stable;focus
 bindsym control+mod1+g exec --no-startup-id chromium -no-default-browser-check;focus

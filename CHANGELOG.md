@@ -1,5 +1,21 @@
 # Changelog
 
+## 2026.12.17
+
+### What Changed
+- **Super+W opens your default browser again** (found in the KiroTux i3 v26.12.17 release test on Q): the key ran
+  `exo-open --launch webbrowser`, whose helper files come with xfce4-settings, which the KiroTux X11 ISOs don't
+  ship, so it showed "Could not find fallback webbrowser application". It now starts the default browser
+  (Firefox on the ISO) and falls back to firefox.
+
+### Technical Details
+- `bindsym $mod+w exec --no-startup-id gtk-launch "$(xdg-settings get default-web-browser)" || firefox;focus`:
+  gtk-launch (gtk3) and xdg-settings (xdg-utils) are on every Kiro install; i3 hands the line to `sh -c`.
+- keybindings.txt line updated in the same commit.
+
+### Files Modified
+- `etc/skel/.config/i3/config`, `etc/skel/.config/i3/keybindings.txt`, `CHANGELOG.md`
+
 ## 2026.12.13
 
 ### What Changed
