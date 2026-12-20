@@ -9,6 +9,7 @@
   super + d                 rofi launcher (launcher.sh)
   super + shift + d         dmenu_run
   super + ctrl + s          kiro-keybindings (cheatsheet)
+  super + ctrl + shift + g  gaming-tweak-tool (Steam, GameMode, game tweaks)
   super + Return            alacritty (terminal)
   super + KP_Enter          alacritty (terminal)
   super + t                 alacritty (terminal)

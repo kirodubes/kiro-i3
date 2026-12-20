@@ -122,6 +122,9 @@ bindsym $mod+d exec --no-startup-id ~/.config/i3/launcher/launcher.sh
 # keybindings cheatsheet
 bindsym $mod+Ctrl+s exec --no-startup-id kiro-keybindings
 
+# Gaming Tweak Tool (Premium when installed)
+bindsym $mod+Ctrl+Shift+g exec --no-startup-id gaming-tweak-tool
+
 # start xfce4-appfinder
 bindsym mod1+F2 exec --no-startup-id xfce4-appfinder --collapsed
 
